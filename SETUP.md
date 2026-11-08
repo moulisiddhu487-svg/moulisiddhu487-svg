@@ -81,8 +81,11 @@ portrait:
 # Install dependencies (one time only)
 pip install -r requirements.txt
 
-# Generate everything — one command does it all
-python scripts/generate_portrait.py
+# Generate everything — run each generator in order
+python scripts/generate_contributions_svg.py
+python scripts/generate_bento_svg.py
+python scripts/generate_skills_svg.py
+python scripts/render_readme.py
 
 # Preview locally before pushing (opens in browser)
 python scripts/preview.py
@@ -104,7 +107,10 @@ By default, your profile is **static** — the SVGs capture your metrics at the 
 * **Option A: Manual Updates (Default — no setup required)**:
   Whenever you push new code or want to refresh your numbers, simply re-run:
   ```bash
-  python scripts/generate_portrait.py
+  python scripts/generate_contributions_svg.py
+  python scripts/generate_bento_svg.py
+  python scripts/generate_skills_svg.py
+  python scripts/render_readme.py
   git add assets/ README.md config.yml
   git commit -m "chore: refresh profile metrics"
   git push origin main
@@ -122,34 +128,27 @@ By default, your profile is **static** — the SVGs capture your metrics at the 
 
 ## 🔄 How the Generator Works
 
-You only ever run **one command**: `python scripts/generate_portrait.py`
-
-It automatically chains all 5 scripts in order:
+Run the four generator scripts in order:
 
 ```
-config.yml + source-photo.jpg
+config.yml
         │
         ▼
-┌──────────────────────────┐
-│  generate_portrait.py    │  Removes background, enhances lighting,
-│  (entry point)           │  converts photo → animated dot-matrix SVG
-└──────────┬───────────────┘
-           │ calls ▼
-┌──────────────────────────┐
-│  generate_skills_svg.py  │  Reads skills: from config.yml →
-│                          │  generates animated radar chart SVG
-└──────────┬───────────────┘
-           │ calls ▼
 ┌──────────────────────────────┐
 │ generate_contributions_svg.py│  Fetches live contributions from GitHub →
 │                              │  generates animated activity flow SVG
 └──────────┬───────────────────┘
-           │ calls ▼
+           │ ▼
 ┌──────────────────────────────┐
 │ generate_bento_svg.py        │  Native GitHub metrics + milestones →
 │                              │  generates 2x2 Bento Showcase SVG
 └──────────┬───────────────────┘
-           │ calls ▼
+           │ ▼
+┌──────────────────────────┐
+│  generate_skills_svg.py  │  Reads skills: from config.yml →
+│                          │  generates animated radar chart SVG
+└──────────┬───────────────┘
+           │ ▼
 ┌──────────────────────────┐
 │  render_readme.py        │  Fills {{ placeholders }} in the template
 │                          │  with your config data → generates README.md
@@ -178,7 +177,7 @@ Adjust the portrait look anytime in `config.yml` under `portrait:`:
 | `reveal_style` | `rows`, `columns`, `diagonal` | Draw-in animation pattern |
 | `grid_spacing_px` | `6` to `14` | Dot density (smaller = sharper, larger = minimalist) |
 
-After any change, just rerun: `python scripts/generate_portrait.py`
+After any change, just rerun the four generator scripts from Step 3.
 
 ---
 
@@ -199,7 +198,6 @@ your-username/
 ├── templates/
 │   └── README.template.md          # Layout template (don't edit)
 ├── scripts/
-│   ├── generate_portrait.py        # Entry point — runs all generators
 │   ├── generate_skills_svg.py      # Generates skill radar from config
 │   ├── generate_contributions_svg.py# Generates live contribution graph
 │   ├── generate_bento_svg.py       # Generates 2x2 Bento Showcase

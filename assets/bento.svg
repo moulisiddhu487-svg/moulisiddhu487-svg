@@ -212,7 +212,7 @@
           font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif"
           font-size="16"
           font-weight="bold">
-        238
+        243
       </text>
 
       <text
@@ -494,18 +494,18 @@
         <rect
             x="1"
             y="70.0"
-            width="20.1"
+            width="19.4"
             height="12"
             rx="5"
             fill="#384d54"/>
         
         <text
-            x="28.1"
+            x="27.4"
             y="77.4"
             fill="#e6edf3"
             font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif"
             font-size="9.5"
-            font-weight="700">3.4%</text>
+            font-weight="700">3.3%</text>
         
         <text
             x="664.0"
@@ -528,18 +528,18 @@
         <rect
             x="1"
             y="93.0"
-            width="20.1"
+            width="19.4"
             height="12"
             rx="5"
             fill="#663399"/>
         
         <text
-            x="28.1"
+            x="27.4"
             y="100.4"
             fill="#e6edf3"
             font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif"
             font-size="9.5"
-            font-weight="700">3.4%</text>
+            font-weight="700">3.3%</text>
         
         <text
             x="664.0"
@@ -562,18 +562,18 @@
         <rect
             x="1"
             y="116.0"
-            width="31.8"
+            width="31.1"
             height="12"
             rx="5"
             fill="#89e051"/>
         
         <text
-            x="39.8"
+            x="39.1"
             y="123.4"
             fill="#e6edf3"
             font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif"
             font-size="9.5"
-            font-weight="700">5.2%</text>
+            font-weight="700">5.1%</text>
         
         <text
             x="664.0"
@@ -596,18 +596,18 @@
         <rect
             x="1"
             y="139.0"
-            width="37.0"
+            width="36.4"
             height="12"
             rx="5"
             fill="#7355dd"/>
         
         <text
-            x="45.0"
+            x="44.4"
             y="146.4"
             fill="#e6edf3"
             font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif"
             font-size="9.5"
-            font-weight="700">6.0%</text>
+            font-weight="700">5.9%</text>
         
         <text
             x="664.0"
@@ -630,18 +630,18 @@
         <rect
             x="1"
             y="162.0"
-            width="125.4"
+            width="134.5"
             height="12"
             rx="5"
-            fill="#e34c26"/>
+            fill="#00ADD8"/>
         
         <text
-            x="133.4"
+            x="142.5"
             y="169.4"
             fill="#e6edf3"
             font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif"
             font-size="9.5"
-            font-weight="700">19.6%</text>
+            font-weight="700">21.0%</text>
         
         <text
             x="664.0"
@@ -649,7 +649,7 @@
             fill="#e6edf3"
             font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif"
             font-size="11.5"
-            font-weight="700">HTML</text>
+            font-weight="700">Go</text>
         
         <rect
             x="0"
@@ -664,18 +664,18 @@
         <rect
             x="1"
             y="185.0"
-            width="137.8"
+            width="138.4"
             height="12"
             rx="5"
-            fill="#00ADD8"/>
+            fill="#e34c26"/>
         
         <text
-            x="145.8"
+            x="146.4"
             y="192.4"
             fill="#e6edf3"
             font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif"
             font-size="9.5"
-            font-weight="700">21.5%</text>
+            font-weight="700">21.6%</text>
         
         <text
             x="664.0"
@@ -683,7 +683,7 @@
             fill="#e6edf3"
             font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif"
             font-size="11.5"
-            font-weight="700">Go</text>
+            font-weight="700">HTML</text>
         
         <rect
             x="0"
@@ -698,18 +698,18 @@
         <rect
             x="1"
             y="208.0"
-            width="218.3"
+            width="213.2"
             height="12"
             rx="5"
             fill="#3572A5"/>
         
         <text
-            x="226.3"
+            x="221.2"
             y="215.4"
             fill="#e6edf3"
             font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif"
             font-size="9.5"
-            font-weight="700">33.9%</text>
+            font-weight="700">33.1%</text>
         
         <text
             x="664.0"

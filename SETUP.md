@@ -13,8 +13,8 @@ Get your own animated GitHub profile README in minutes. **You only edit 2 things
 
 ### Step 2 · Personalize (only 2 files to touch)
 
-**① Drop your photo** at `assets/source-photo.jpg`
-> Any portrait photo (JPG or PNG) works. The script will automatically remove the background, center your face, enhance lighting, and convert it into the animated dot-matrix portrait. Your source photo stays local — it's gitignored and never pushed to GitHub.
+**① Swap in your portrait** (optional) — replace `assets/portrait.svg`
+> The portrait at the top of the profile is a pre-made dot-matrix SVG that ships with the repo — no script here generates it from a photo. To use your own, replace `assets/portrait.svg` with a dot-matrix SVG of the same name. Dropping a photo at `assets/source-photo.jpg` does nothing on its own: no generator script reads it, and the `portrait:` settings in `config.yml` are currently unused.
 
 **② Edit `config.yml`** — this single file controls your entire profile:
 ```yaml
@@ -167,6 +167,8 @@ Then optionally:
 
 ## 🎨 Customizing the Portrait
 
+⚠️ The `portrait:` settings in `config.yml` are placeholders for a future portrait generator — no script reads them yet, so changing them has no effect today.
+
 Adjust the portrait look anytime in `config.yml` under `portrait:`:
 
 | Setting | Options | Description |
@@ -177,7 +179,7 @@ Adjust the portrait look anytime in `config.yml` under `portrait:`:
 | `reveal_style` | `rows`, `columns`, `diagonal` | Draw-in animation pattern |
 | `grid_spacing_px` | `6` to `14` | Dot density (smaller = sharper, larger = minimalist) |
 
-After any change, just rerun the four generator scripts from Step 3.
+To change the portrait today, replace `assets/portrait.svg` directly; the settings table below documents the planned generator options.
 
 ---
 
@@ -191,7 +193,7 @@ your-username/
 ├── config.yml                      # ← EDIT THIS to personalize everything
 ├── assets/
 │   ├── source-photo.jpg            # ← DROP YOUR PHOTO HERE (gitignored, stays local)
-│   ├── portrait.svg                # Auto-generated dot-matrix portrait
+│   ├── portrait.svg                # Dot-matrix portrait (committed asset — replace it to change your portrait)
 │   ├── skills.svg                  # Auto-generated skill radar chart
 │   ├── contributions.svg           # Auto-generated live activity flow
 │   └── bento.svg                   # Auto-generated 2x2 Bento Showcase
